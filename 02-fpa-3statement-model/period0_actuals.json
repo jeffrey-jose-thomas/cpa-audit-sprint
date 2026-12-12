@@ -1,0 +1,203 @@
+{
+  "entity": "Pacific Coast Industrial Supply Ltd.",
+  "period_0_label": "Nov 2026 (Actual)",
+  "period_0_end_date": "2026-11-30",
+  "currency": "CAD",
+  "summary_kpis": {
+    "gross_sales": 31285.0,
+    "sales_returns_discounts": -725.0,
+    "net_revenue": 30560.0,
+    "total_cogs": 17905.0,
+    "gross_profit": 12655.0,
+    "gross_margin_pct": 0.414103,
+    "ebitda_opex": 13385.0,
+    "ebitda": -730.0,
+    "depreciation": 300.0,
+    "net_income": -1030.0,
+    "cash": 120571.5,
+    "accounts_receivable": 19908.0,
+    "inventory": 5345.0,
+    "prepaid_insurance": 4400.0,
+    "gross_ppe": 18000.0,
+    "accum_depreciation": -300.0,
+    "net_ppe": 17700.0,
+    "total_assets": 167924.5,
+    "accounts_payable": 15730.0,
+    "accrued_liabilities": 120.0,
+    "unearned_revenue": 4000.0,
+    "net_gst_payable_itc": -895.5,
+    "common_shares": 150000.0,
+    "retained_earnings": -1030.0,
+    "total_liab_equity": 167924.5
+  },
+  "accounts": {
+    "1010": {
+      "name": "TD Commercial Chequing",
+      "fs_map": "BS - Asset",
+      "adj_debit": 120571.5,
+      "adj_credit": 0.0,
+      "natural_balance": 120571.5
+    },
+    "1200": {
+      "name": "Accounts Receivable (A/R)",
+      "fs_map": "BS - Asset",
+      "adj_debit": 19908.0,
+      "adj_credit": 0.0,
+      "natural_balance": 19908.0
+    },
+    "1300": {
+      "name": "Inventory Asset",
+      "fs_map": "BS - Asset",
+      "adj_debit": 5345.0,
+      "adj_credit": 0.0,
+      "natural_balance": 5345.0
+    },
+    "1400": {
+      "name": "Prepaid Insurance",
+      "fs_map": "BS - Asset",
+      "adj_debit": 4400.0,
+      "adj_credit": 0.0,
+      "natural_balance": 4400.0
+    },
+    "1510": {
+      "name": "Warehouse Equipment",
+      "fs_map": "BS - Asset",
+      "adj_debit": 18000.0,
+      "adj_credit": 0.0,
+      "natural_balance": 18000.0
+    },
+    "1520": {
+      "name": "Accumulated Depreciation - Equipment",
+      "fs_map": "BS - Asset",
+      "adj_debit": 0.0,
+      "adj_credit": 300.0,
+      "natural_balance": -300.0
+    },
+    "2000": {
+      "name": "Accounts Payable (A/P)",
+      "fs_map": "BS - Liab",
+      "adj_debit": 0.0,
+      "adj_credit": 15730.0,
+      "natural_balance": 15730.0
+    },
+    "2100": {
+      "name": "Accrued Liabilities",
+      "fs_map": "BS - Liab",
+      "adj_debit": 0.0,
+      "adj_credit": 120.0,
+      "natural_balance": 120.0
+    },
+    "2200": {
+      "name": "Unearned Revenue",
+      "fs_map": "BS - Liab",
+      "adj_debit": 0.0,
+      "adj_credit": 4000.0,
+      "natural_balance": 4000.0
+    },
+    "2300": {
+      "name": "GST/HST Payable (Net Recoverable ITC)",
+      "fs_map": "BS - Liab",
+      "adj_debit": 895.5,
+      "adj_credit": 0.0,
+      "natural_balance": -895.5
+    },
+    "3010": {
+      "name": "Common Shares",
+      "fs_map": "BS - Equity",
+      "adj_debit": 0.0,
+      "adj_credit": 150000.0,
+      "natural_balance": 150000.0
+    },
+    "3200": {
+      "name": "Retained Earnings",
+      "fs_map": "BS - Equity",
+      "adj_debit": 0.0,
+      "adj_credit": 0.0,
+      "natural_balance": 0.0
+    },
+    "4010": {
+      "name": "Wholesale Product Sales",
+      "fs_map": "IS - Rev",
+      "adj_debit": 0.0,
+      "adj_credit": 31285.0,
+      "natural_balance": 31285.0
+    },
+    "4020": {
+      "name": "Sales Discounts & Returns",
+      "fs_map": "IS - Rev",
+      "adj_debit": 725.0,
+      "adj_credit": 0.0,
+      "natural_balance": -725.0
+    },
+    "5010": {
+      "name": "Cost of Goods Sold (QBO SKU COGS)",
+      "fs_map": "IS - COGS",
+      "adj_debit": 17255.0,
+      "adj_credit": 0.0,
+      "natural_balance": 17255.0
+    },
+    "5020": {
+      "name": "Freight-In & Inbound Shipping",
+      "fs_map": "IS - COGS",
+      "adj_debit": 650.0,
+      "adj_credit": 0.0,
+      "natural_balance": 650.0
+    },
+    "6010": {
+      "name": "Warehouse Rent Expense",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 3200.0,
+      "adj_credit": 0.0,
+      "natural_balance": 3200.0
+    },
+    "6020": {
+      "name": "Salaries & Wages Expenses",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 7600.0,
+      "adj_credit": 0.0,
+      "natural_balance": 7600.0
+    },
+    "6030": {
+      "name": "Utilities Expense",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 600.0,
+      "adj_credit": 0.0,
+      "natural_balance": 600.0
+    },
+    "6040": {
+      "name": "Insurance Expense",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 400.0,
+      "adj_credit": 0.0,
+      "natural_balance": 400.0
+    },
+    "6050": {
+      "name": "Depreciation Expense",
+      "fs_map": "IS - Other",
+      "adj_debit": 300.0,
+      "adj_credit": 0.0,
+      "natural_balance": 300.0
+    },
+    "6060": {
+      "name": "Office & Warehouse Supplies",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 340.0,
+      "adj_credit": 0.0,
+      "natural_balance": 340.0
+    },
+    "6070": {
+      "name": "Professional & Legal Fees",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 1200.0,
+      "adj_credit": 0.0,
+      "natural_balance": 1200.0
+    },
+    "6080": {
+      "name": "Bank Service Charges",
+      "fs_map": "IS - OpEx",
+      "adj_debit": 45.0,
+      "adj_credit": 0.0,
+      "natural_balance": 45.0
+    }
+  }
+}
