@@ -1,0 +1,126 @@
+po_number,po_date,vendor_id,vendor_name,sku,description,ordered_qty,po_unit_price,po_total,approval_status
+PO-5001,2026-02-03,V-104,Northern Safety Gear Co.,IND-104,Pallet Wrap & Strapping Kit,55,49.00,2695.00,Approved
+PO-5002,2026-02-05,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,14,68.50,959.00,Approved
+PO-5003,2026-02-07,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,66,49.00,3234.00,Approved
+PO-5004,2026-02-09,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,11,34.00,374.00,Approved
+PO-5005,2026-02-11,V-102,Cascade Hydraulic Supply Ltd.,IND-101,Heavy-Duty Steel Valves,34,125.00,4250.00,Approved
+PO-5006,2026-02-13,V-102,Cascade Hydraulic Supply Ltd.,IND-101,Heavy-Duty Steel Valves,61,125.00,7625.00,Approved
+PO-5007,2026-02-15,V-105,Fraser Valley Freight Lines,IND-102,Hydraulic Hose Assemblies,19,68.50,1301.50,Approved
+PO-5008,2026-02-17,V-106,Metro Industrial Lubricants,IND-104,Pallet Wrap & Strapping Kit,36,49.00,1764.00,Approved
+PO-5009,2026-02-19,V-102,Cascade Hydraulic Supply Ltd.,IND-104,Pallet Wrap & Strapping Kit,23,49.00,1127.00,Approved
+PO-5010,2026-02-21,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,38,125.00,4750.00,Approved
+PO-5011,2026-02-23,V-101,Apex Fasteners & Steel Corp.,IND-104,Pallet Wrap & Strapping Kit,14,49.00,686.00,Approved
+PO-5012,2026-02-25,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,67,49.00,3283.00,Approved
+PO-5013,2026-02-27,V-102,Cascade Hydraulic Supply Ltd.,IND-102,Hydraulic Hose Assemblies,14,68.50,959.00,Approved
+PO-5014,2026-03-01,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,33,34.00,1122.00,Approved
+PO-5015,2026-03-03,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,51,125.00,6375.00,Approved
+PO-5016,2026-03-05,V-101,Apex Fasteners & Steel Corp.,IND-102,Hydraulic Hose Assemblies,46,68.50,3151.00,Approved
+PO-5017,2026-03-07,V-102,Cascade Hydraulic Supply Ltd.,IND-102,Hydraulic Hose Assemblies,11,68.50,753.50,Approved
+PO-5018,2026-03-09,V-106,Metro Industrial Lubricants,IND-103,Industrial Safety Helmets,51,34.00,1734.00,Approved
+PO-5019,2026-03-11,V-102,Cascade Hydraulic Supply Ltd.,IND-103,Industrial Safety Helmets,48,34.00,1632.00,Approved
+PO-5020,2026-03-13,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,75,34.00,2550.00,Approved
+PO-5021,2026-03-15,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,80,34.00,2720.00,Approved
+PO-5022,2026-03-17,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,56,125.00,7000.00,Approved
+PO-5023,2026-03-19,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,45,68.50,3082.50,Approved
+PO-5024,2026-03-21,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,22,125.00,2750.00,Approved
+PO-5025,2026-03-23,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,61,125.00,7625.00,Approved
+PO-5026,2026-03-25,V-101,Apex Fasteners & Steel Corp.,IND-102,Hydraulic Hose Assemblies,24,68.50,1644.00,Approved
+PO-5027,2026-03-27,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,72,125.00,9000.00,Approved
+PO-5028,2026-03-29,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,70,125.00,8750.00,Approved
+PO-5029,2026-03-31,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,14,125.00,1750.00,Approved
+PO-5030,2026-04-02,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,40,49.00,1960.00,Approved
+PO-5031,2026-04-04,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,28,125.00,3500.00,Approved
+PO-5032,2026-04-06,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,27,34.00,918.00,Approved
+PO-5033,2026-04-08,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,49,125.00,6125.00,Approved
+PO-5034,2026-04-10,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,65,34.00,2210.00,Approved
+PO-5035,2026-04-12,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,52,49.00,2548.00,Approved
+PO-5036,2026-04-14,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,55,68.50,3767.50,Approved
+PO-5037,2026-04-16,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,16,34.00,544.00,Approved
+PO-5038,2026-04-18,V-101,Apex Fasteners & Steel Corp.,IND-102,Hydraulic Hose Assemblies,35,68.50,2397.50,Approved
+PO-5039,2026-04-20,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,34,125.00,4250.00,Approved
+PO-5040,2026-04-22,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,75,68.50,5137.50,Approved
+PO-5041,2026-04-24,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,44,125.00,5500.00,Approved
+PO-5042,2026-04-26,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,66,125.00,8250.00,Approved
+PO-5043,2026-04-28,V-104,Northern Safety Gear Co.,IND-104,Pallet Wrap & Strapping Kit,57,49.00,2793.00,Approved
+PO-5044,2026-04-30,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,40,125.00,5000.00,Approved
+PO-5045,2026-05-02,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,68,68.50,4658.00,Approved
+PO-5046,2026-05-04,V-104,Northern Safety Gear Co.,IND-101,Heavy-Duty Steel Valves,55,125.00,6875.00,Approved
+PO-5047,2026-05-06,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,59,68.50,4041.50,Approved
+PO-5048,2026-05-08,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,56,49.00,2744.00,Approved
+PO-5049,2026-05-10,V-104,Northern Safety Gear Co.,IND-104,Pallet Wrap & Strapping Kit,67,49.00,3283.00,Approved
+PO-5050,2026-05-12,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,70,68.50,4795.00,Approved
+PO-5051,2026-05-14,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,26,125.00,3250.00,Approved
+PO-5052,2026-05-16,V-106,Metro Industrial Lubricants,IND-104,Pallet Wrap & Strapping Kit,67,49.00,3283.00,Approved
+PO-5053,2026-05-18,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,58,68.50,3973.00,Approved
+PO-5054,2026-05-20,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,27,68.50,1849.50,Approved
+PO-5055,2026-05-22,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,48,68.50,3288.00,Approved
+PO-5056,2026-05-24,V-106,Metro Industrial Lubricants,IND-104,Pallet Wrap & Strapping Kit,51,49.00,2499.00,Approved
+PO-5057,2026-05-26,V-105,Fraser Valley Freight Lines,IND-102,Hydraulic Hose Assemblies,30,68.50,2055.00,Approved
+PO-5058,2026-05-28,V-101,Apex Fasteners & Steel Corp.,IND-102,Hydraulic Hose Assemblies,27,68.50,1849.50,Approved
+PO-5059,2026-05-30,V-102,Cascade Hydraulic Supply Ltd.,IND-103,Industrial Safety Helmets,57,34.00,1938.00,Approved
+PO-5060,2026-06-01,V-101,Apex Fasteners & Steel Corp.,IND-102,Hydraulic Hose Assemblies,78,68.50,5343.00,Approved
+PO-5061,2026-06-03,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,48,34.00,1632.00,Approved
+PO-5062,2026-06-05,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,64,49.00,3136.00,Approved
+PO-5063,2026-06-07,V-102,Cascade Hydraulic Supply Ltd.,IND-104,Pallet Wrap & Strapping Kit,28,49.00,1372.00,Approved
+PO-5064,2026-06-09,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,22,34.00,748.00,Approved
+PO-5065,2026-06-11,V-106,Metro Industrial Lubricants,IND-104,Pallet Wrap & Strapping Kit,62,49.00,3038.00,Approved
+PO-5066,2026-06-13,V-102,Cascade Hydraulic Supply Ltd.,IND-102,Hydraulic Hose Assemblies,22,68.50,1507.00,Approved
+PO-5067,2026-06-15,V-104,Northern Safety Gear Co.,IND-104,Pallet Wrap & Strapping Kit,22,49.00,1078.00,Approved
+PO-5068,2026-06-17,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,77,34.00,2618.00,Approved
+PO-5069,2026-06-19,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,52,49.00,2548.00,Approved
+PO-5070,2026-06-21,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,68,68.50,4658.00,Approved
+PO-5071,2026-06-23,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,25,49.00,1225.00,Approved
+PO-5072,2026-06-25,V-106,Metro Industrial Lubricants,IND-104,Pallet Wrap & Strapping Kit,80,49.00,3920.00,Approved
+PO-5073,2026-06-27,V-102,Cascade Hydraulic Supply Ltd.,IND-103,Industrial Safety Helmets,16,34.00,544.00,Approved
+PO-5074,2026-06-29,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,30,68.50,2055.00,Approved
+PO-5075,2026-07-01,V-104,Northern Safety Gear Co.,IND-101,Heavy-Duty Steel Valves,43,125.00,5375.00,Approved
+PO-5076,2026-07-03,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,22,34.00,748.00,Approved
+PO-5077,2026-07-05,V-105,Fraser Valley Freight Lines,IND-103,Industrial Safety Helmets,60,34.00,2040.00,Approved
+PO-5078,2026-07-07,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,80,34.00,2720.00,Approved
+PO-5079,2026-07-09,V-103,Pacific Packaging & Crates Inc.,IND-102,Hydraulic Hose Assemblies,38,68.50,2603.00,Approved
+PO-5080,2026-07-11,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,23,49.00,1127.00,Approved
+PO-5081,2026-07-13,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,53,34.00,1802.00,Approved
+PO-5082,2026-07-15,V-102,Cascade Hydraulic Supply Ltd.,IND-102,Hydraulic Hose Assemblies,30,68.50,2055.00,Approved
+PO-5083,2026-07-17,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,64,125.00,8000.00,Approved
+PO-5084,2026-07-19,V-105,Fraser Valley Freight Lines,IND-102,Hydraulic Hose Assemblies,77,68.50,5274.50,Approved
+PO-5085,2026-07-21,V-105,Fraser Valley Freight Lines,IND-103,Industrial Safety Helmets,30,34.00,1020.00,Approved
+PO-5086,2026-07-23,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,21,49.00,1029.00,Approved
+PO-5087,2026-07-25,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,69,34.00,2346.00,Approved
+PO-5088,2026-07-27,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,62,68.50,4247.00,Approved
+PO-5089,2026-07-29,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,16,125.00,2000.00,Approved
+PO-5090,2026-07-31,V-105,Fraser Valley Freight Lines,IND-102,Hydraulic Hose Assemblies,76,68.50,5206.00,Approved
+PO-5091,2026-08-02,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,17,68.50,1164.50,Approved
+PO-5092,2026-08-04,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,71,68.50,4863.50,Approved
+PO-5093,2026-08-06,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,73,34.00,2482.00,Approved
+PO-5094,2026-08-08,V-101,Apex Fasteners & Steel Corp.,IND-104,Pallet Wrap & Strapping Kit,26,49.00,1274.00,Approved
+PO-5095,2026-08-10,V-102,Cascade Hydraulic Supply Ltd.,IND-103,Industrial Safety Helmets,40,34.00,1360.00,Approved
+PO-5096,2026-08-12,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,70,125.00,8750.00,Approved
+PO-5097,2026-08-14,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,56,125.00,7000.00,Approved
+PO-5098,2026-08-16,V-105,Fraser Valley Freight Lines,IND-103,Industrial Safety Helmets,77,34.00,2618.00,Approved
+PO-5099,2026-08-18,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,12,49.00,588.00,Approved
+PO-5100,2026-08-20,V-106,Metro Industrial Lubricants,IND-103,Industrial Safety Helmets,35,34.00,1190.00,Approved
+PO-5101,2026-08-22,V-102,Cascade Hydraulic Supply Ltd.,IND-101,Heavy-Duty Steel Valves,38,125.00,4750.00,Approved
+PO-5102,2026-08-24,V-106,Metro Industrial Lubricants,IND-103,Industrial Safety Helmets,35,34.00,1190.00,Approved
+PO-5103,2026-08-26,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,11,49.00,539.00,Approved
+PO-5104,2026-08-28,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,15,125.00,1875.00,Approved
+PO-5105,2026-08-30,V-103,Pacific Packaging & Crates Inc.,IND-101,Heavy-Duty Steel Valves,53,125.00,6625.00,Approved
+PO-5106,2026-09-01,V-106,Metro Industrial Lubricants,IND-103,Industrial Safety Helmets,32,34.00,1088.00,Approved
+PO-5107,2026-09-03,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,50,34.00,1700.00,Approved
+PO-5108,2026-09-05,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,35,125.00,4375.00,Approved
+PO-5109,2026-09-07,V-106,Metro Industrial Lubricants,IND-101,Heavy-Duty Steel Valves,63,125.00,7875.00,Approved
+PO-5110,2026-09-09,V-104,Northern Safety Gear Co.,IND-102,Hydraulic Hose Assemblies,40,68.50,2740.00,Approved
+PO-5111,2026-09-11,V-106,Metro Industrial Lubricants,IND-103,Industrial Safety Helmets,72,34.00,2448.00,Approved
+PO-5112,2026-09-13,V-104,Northern Safety Gear Co.,IND-101,Heavy-Duty Steel Valves,19,125.00,2375.00,Approved
+PO-5113,2026-09-15,V-102,Cascade Hydraulic Supply Ltd.,IND-103,Industrial Safety Helmets,26,34.00,884.00,Approved
+PO-5114,2026-09-17,V-102,Cascade Hydraulic Supply Ltd.,IND-101,Heavy-Duty Steel Valves,74,125.00,9250.00,Approved
+PO-5115,2026-09-19,V-101,Apex Fasteners & Steel Corp.,IND-103,Industrial Safety Helmets,71,34.00,2414.00,Approved
+PO-5116,2026-09-21,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,35,125.00,4375.00,Approved
+PO-5117,2026-09-23,V-104,Northern Safety Gear Co.,IND-101,Heavy-Duty Steel Valves,61,125.00,7625.00,Approved
+PO-5118,2026-09-25,V-101,Apex Fasteners & Steel Corp.,IND-104,Pallet Wrap & Strapping Kit,49,49.00,2401.00,Approved
+PO-5119,2026-09-27,V-103,Pacific Packaging & Crates Inc.,IND-103,Industrial Safety Helmets,74,34.00,2516.00,Approved
+PO-5120,2026-09-29,V-105,Fraser Valley Freight Lines,IND-104,Pallet Wrap & Strapping Kit,33,49.00,1617.00,Approved
+PO-5121,2026-10-05,V-101,Apex Fasteners & Steel Corp.,IND-101,Heavy-Duty Steel Valves,40,125.00,5000.00,Approved
+PO-5122,2026-10-12,V-102,Cascade Hydraulic Supply Ltd.,IND-102,Hydraulic Hose Assemblies,50,68.50,3425.00,Approved
+PO-5123,2026-10-20,V-103,Pacific Packaging & Crates Inc.,IND-104,Pallet Wrap & Strapping Kit,60,49.00,2940.00,Approved
+PO-5125,2026-11-05,V-105,Fraser Valley Freight Lines,IND-101,Heavy-Duty Steel Valves,20,125.00,2500.00,Approved
+PO-5126,2026-11-12,V-106,Metro Industrial Lubricants,IND-102,Hydraulic Hose Assemblies,30,68.50,2055.00,Approved
