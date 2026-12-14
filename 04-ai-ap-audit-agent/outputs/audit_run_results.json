@@ -1,0 +1,482 @@
+{
+  "run_timestamp_utc": "2026-12-14T10:00:07.624754+00:00",
+  "company_name": "Pacific Coast Industrial Supply Ltd.",
+  "model_used": "gemini-3.5-flash-lite",
+  "total_invoices_processed": 10,
+  "approved_count": 6,
+  "approved_gross_total_cad": 14983.5,
+  "quarantined_count": 4,
+  "quarantined_gross_total_cad": 13842.5,
+  "records": [
+    {
+      "source_pdf": "INV-2026-401_Apex_Fasteners.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-101",
+        "vendor_name": "Apex Industrial Fasteners Inc.",
+        "gst_reg_number": "849201145RT0001",
+        "invoice_number": "AF-8821",
+        "invoice_date": "2026-12-02",
+        "due_date": "2027-01-01",
+        "po_number": "PO-6101",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "IND-101",
+            "description": "Grade-8 Hex Bolt Kit (Box of 500)",
+            "quantity": 10.0,
+            "unit_price": 125.0,
+            "line_total": 1250.0
+          },
+          {
+            "sku": "IND-102",
+            "description": "Stainless Lock Washer Assortment",
+            "quantity": 12.0,
+            "unit_price": 50.0,
+            "line_total": 600.0
+          }
+        ],
+        "subtotal": 1850.0,
+        "gst_amount": 92.5,
+        "total_amount": 1942.5
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-101",
+        "vendor_name": "Apex Industrial Fasteners Inc.",
+        "invoice_number": "AF-8821",
+        "po_number": "PO-6101",
+        "subtotal": 1850.0,
+        "gst_amount": 92.5,
+        "total_amount": 1942.5,
+        "default_gl_account": "1300",
+        "default_gl_name": "Inventory - Resale Hardware",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-402_Cascade_Hydraulic.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-102",
+        "vendor_name": "Cascade Hydraulic Supply Ltd.",
+        "gst_reg_number": "710394821RT0001",
+        "invoice_number": "CH-4490",
+        "invoice_date": "2026-12-03",
+        "due_date": "2027-01-02",
+        "po_number": "PO-6102",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "IND-204",
+            "description": "High-Pressure Hydraulic Hose Assembly (50ft)",
+            "quantity": 8.0,
+            "unit_price": 275.0,
+            "line_total": 2200.0
+          },
+          {
+            "sku": "IND-209",
+            "description": "Brass Quick-Disconnect Coupler Set",
+            "quantity": 15.0,
+            "unit_price": 80.0,
+            "line_total": 1200.0
+          }
+        ],
+        "subtotal": 3400.0,
+        "gst_amount": 170.0,
+        "total_amount": 3570.0
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-102",
+        "vendor_name": "Cascade Hydraulic Supply Ltd.",
+        "invoice_number": "CH-4490",
+        "po_number": "PO-6102",
+        "subtotal": 3400.0,
+        "gst_amount": 170.0,
+        "total_amount": 3570.0,
+        "default_gl_account": "1300",
+        "default_gl_name": "Inventory - Hydraulic Parts",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-403_Pacific_Packaging.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-103",
+        "vendor_name": "Pacific Rim Packaging Corp.",
+        "gst_reg_number": "602918473RT0001",
+        "invoice_number": "PRP-1920",
+        "invoice_date": "2026-12-04",
+        "due_date": "2027-01-03",
+        "po_number": "PO-6103",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "PKG-011",
+            "description": "Heavy-Duty Corrugated Shipping Cartons (Bundle/50)",
+            "quantity": 16.0,
+            "unit_price": 45.0,
+            "line_total": 720.0
+          },
+          {
+            "sku": "PKG-018",
+            "description": "Industrial Stretch Wrap Film (18-inch Roll)",
+            "quantity": 20.0,
+            "unit_price": 26.0,
+            "line_total": 520.0
+          }
+        ],
+        "subtotal": 1240.0,
+        "gst_amount": 62.0,
+        "total_amount": 1302.0
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-103",
+        "vendor_name": "Pacific Rim Packaging Corp.",
+        "invoice_number": "PRP-1920",
+        "po_number": "PO-6103",
+        "subtotal": 1240.0,
+        "gst_amount": 62.0,
+        "total_amount": 1302.0,
+        "default_gl_account": "6060",
+        "default_gl_name": "Warehouse & Packaging Supplies",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-404_Northern_Safety.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-104",
+        "vendor_name": "Northern Safety & Gear Ltd.",
+        "gst_reg_number": "519283746RT0001",
+        "invoice_number": "NSG-7731",
+        "invoice_date": "2026-12-05",
+        "due_date": "2027-01-04",
+        "po_number": "PO-6104",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "SAF-301",
+            "description": "CSA Class-1 Steel-Toe Work Boots (Bulk Order)",
+            "quantity": 10.0,
+            "unit_price": 180.0,
+            "line_total": 1800.0
+          },
+          {
+            "sku": "SAF-305",
+            "description": "ANSI Cut-Resistant Kevlar Gloves (12-Pack)",
+            "quantity": 10.0,
+            "unit_price": 80.0,
+            "line_total": 800.0
+          }
+        ],
+        "subtotal": 2600.0,
+        "gst_amount": 130.0,
+        "total_amount": 2730.0
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-104",
+        "vendor_name": "Northern Safety & Gear Ltd.",
+        "invoice_number": "NSG-7731",
+        "po_number": "PO-6104",
+        "subtotal": 2600.0,
+        "gst_amount": 130.0,
+        "total_amount": 2730.0,
+        "default_gl_account": "6060",
+        "default_gl_name": "Safety & PPE Supplies",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-405_Fraser_Freight.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-105",
+        "vendor_name": "Fraser Valley Freight Lines",
+        "gst_reg_number": "492817365RT0001",
+        "invoice_number": "FVF-5518",
+        "invoice_date": "2026-12-06",
+        "due_date": "2027-01-05",
+        "po_number": "PO-6105",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "FRT-001",
+            "description": "LTL Pallet Freight - Calgary to Vancouver Route",
+            "quantity": 2.0,
+            "unit_price": 490.0,
+            "line_total": 980.0
+          }
+        ],
+        "subtotal": 980.0,
+        "gst_amount": 49.0,
+        "total_amount": 1029.0
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-105",
+        "vendor_name": "Fraser Valley Freight Lines",
+        "invoice_number": "FVF-5518",
+        "po_number": "PO-6105",
+        "subtotal": 980.0,
+        "gst_amount": 49.0,
+        "total_amount": 1029.0,
+        "default_gl_account": "5020",
+        "default_gl_name": "Freight-In & Inbound Logistics",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-406_Metro_Lubricants.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-106",
+        "vendor_name": "Metro Industrial Lubricants",
+        "gst_reg_number": "384756920RT0001",
+        "invoice_number": "MIL-3309",
+        "invoice_date": "2026-12-07",
+        "due_date": "2027-01-06",
+        "po_number": "PO-6106",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "LUB-501",
+            "description": "Synthetic ISO-46 Hydraulic Oil (205L Drum)",
+            "quantity": 4.0,
+            "unit_price": 825.0,
+            "line_total": 3300.0
+          },
+          {
+            "sku": "LUB-509",
+            "description": "High-Temp Lithium Complex Grease (Case/10)",
+            "quantity": 6.0,
+            "unit_price": 150.0,
+            "line_total": 900.0
+          }
+        ],
+        "subtotal": 4200.0,
+        "gst_amount": 210.0,
+        "total_amount": 4410.0
+      },
+      "audit_decision": {
+        "audit_status": "APPROVED_FOR_POSTING",
+        "vendor_id": "V-106",
+        "vendor_name": "Metro Industrial Lubricants",
+        "invoice_number": "MIL-3309",
+        "po_number": "PO-6106",
+        "subtotal": 4200.0,
+        "gst_amount": 210.0,
+        "total_amount": 4410.0,
+        "default_gl_account": "1300",
+        "default_gl_name": "Inventory - Industrial Lubricants",
+        "payment_terms": "Net 30",
+        "exception_count": 0,
+        "exceptions": []
+      }
+    },
+    {
+      "source_pdf": "INV-2026-407_Cascade_TaxError.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-102",
+        "vendor_name": "Cascade Hydraulic Supply Ltd.",
+        "gst_reg_number": "710394821RT0001",
+        "invoice_number": "CH-4512",
+        "invoice_date": "2026-12-08",
+        "due_date": "2027-01-07",
+        "po_number": "PO-6107",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "IND-212",
+            "description": "Stainless Steel Control Valve 2-Inch",
+            "quantity": 5.0,
+            "unit_price": 400.0,
+            "line_total": 2000.0
+          }
+        ],
+        "subtotal": 2000.0,
+        "gst_amount": 240.0,
+        "total_amount": 2240.0
+      },
+      "audit_decision": {
+        "audit_status": "QUARANTINED_EXCEPTION",
+        "vendor_id": "V-102",
+        "vendor_name": "Cascade Hydraulic Supply Ltd.",
+        "invoice_number": "CH-4512",
+        "po_number": "PO-6107",
+        "subtotal": 2000.0,
+        "gst_amount": 240.0,
+        "total_amount": 2240.0,
+        "default_gl_account": "1300",
+        "default_gl_name": "Inventory - Hydraulic Parts",
+        "payment_terms": "Net 30",
+        "exception_count": 1,
+        "exceptions": [
+          {
+            "control_id": "CTL-AP-03",
+            "severity": "HIGH",
+            "issue": "BC 5% GST Calculation Error",
+            "detail": "Invoice charged $240.00 GST, but 5% BC GST on $2,000.00 is $100.00 (variance: $+140.00)."
+          }
+        ]
+      }
+    },
+    {
+      "source_pdf": "INV-2026-408_Shadow_Logistics.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-999",
+        "vendor_name": "Shadow Logistics Shell LLC",
+        "gst_reg_number": "N/A",
+        "invoice_number": "SLS-9001",
+        "invoice_date": "2026-12-09",
+        "due_date": "2026-12-19",
+        "po_number": "NONE",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "SVC-999",
+            "description": "Expedited Supply Chain Consulting & Routing Retainer",
+            "quantity": 1.0,
+            "unit_price": 2800.0,
+            "line_total": 2800.0
+          }
+        ],
+        "subtotal": 2800.0,
+        "gst_amount": 140.0,
+        "total_amount": 2940.0
+      },
+      "audit_decision": {
+        "audit_status": "QUARANTINED_EXCEPTION",
+        "vendor_id": "V-999",
+        "vendor_name": "Shadow Logistics Shell LLC",
+        "invoice_number": "SLS-9001",
+        "po_number": "NONE",
+        "subtotal": 2800.0,
+        "gst_amount": 140.0,
+        "total_amount": 2940.0,
+        "default_gl_account": "UNASSIGNED",
+        "default_gl_name": "UNASSIGNED",
+        "payment_terms": "UNKNOWN",
+        "exception_count": 1,
+        "exceptions": [
+          {
+            "control_id": "CTL-AP-01",
+            "severity": "HIGH",
+            "issue": "Unapproved / Ghost Vendor",
+            "detail": "Vendor ID 'V-999' (Shadow Logistics Shell LLC) does not exist in the Approved Vendor Master table."
+          }
+        ]
+      }
+    },
+    {
+      "source_pdf": "INV-2026-409_Apex_Duplicate.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-101",
+        "vendor_name": "Apex Industrial Fasteners Inc.",
+        "gst_reg_number": "849201145RT0001",
+        "invoice_number": "AF-8821",
+        "invoice_date": "2026-12-10",
+        "due_date": "2027-01-09",
+        "po_number": "PO-6101",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "IND-101",
+            "description": "Grade-8 Hex Bolt Kit (Box of 500)",
+            "quantity": 10.0,
+            "unit_price": 125.0,
+            "line_total": 1250.0
+          },
+          {
+            "sku": "IND-102",
+            "description": "Stainless Lock Washer Assortment",
+            "quantity": 12.0,
+            "unit_price": 50.0,
+            "line_total": 600.0
+          }
+        ],
+        "subtotal": 1850.0,
+        "gst_amount": 92.5,
+        "total_amount": 1942.5
+      },
+      "audit_decision": {
+        "audit_status": "QUARANTINED_EXCEPTION",
+        "vendor_id": "V-101",
+        "vendor_name": "Apex Industrial Fasteners Inc.",
+        "invoice_number": "AF-8821",
+        "po_number": "PO-6101",
+        "subtotal": 1850.0,
+        "gst_amount": 92.5,
+        "total_amount": 1942.5,
+        "default_gl_account": "1300",
+        "default_gl_name": "Inventory - Resale Hardware",
+        "payment_terms": "Net 30",
+        "exception_count": 1,
+        "exceptions": [
+          {
+            "control_id": "CTL-AP-02",
+            "severity": "HIGH",
+            "issue": "Intra-Batch Duplicate Invoice",
+            "detail": "Invoice 'AF-8821' for Vendor 'V-101' already appeared earlier in the current PDF processing batch."
+          }
+        ]
+      }
+    },
+    {
+      "source_pdf": "INV-2026-410_Northern_PolicyLimit.pdf",
+      "extracted_invoice": {
+        "vendor_id": "V-104",
+        "vendor_name": "Northern Safety & Gear Ltd.",
+        "gst_reg_number": "519283746RT0001",
+        "invoice_number": "NSG-7799",
+        "invoice_date": "2026-12-11",
+        "due_date": "2027-01-10",
+        "po_number": "PO-6108",
+        "currency": "CAD",
+        "line_items": [
+          {
+            "sku": "SAF-410",
+            "description": "Automated Warehouse Gas Detection & Fall Arrest System",
+            "quantity": 2.0,
+            "unit_price": 3200.0,
+            "line_total": 6400.0
+          }
+        ],
+        "subtotal": 6400.0,
+        "gst_amount": 320.0,
+        "total_amount": 6720.0
+      },
+      "audit_decision": {
+        "audit_status": "QUARANTINED_EXCEPTION",
+        "vendor_id": "V-104",
+        "vendor_name": "Northern Safety & Gear Ltd.",
+        "invoice_number": "NSG-7799",
+        "po_number": "PO-6108",
+        "subtotal": 6400.0,
+        "gst_amount": 320.0,
+        "total_amount": 6720.0,
+        "default_gl_account": "6060",
+        "default_gl_name": "Safety & PPE Supplies",
+        "payment_terms": "Net 30",
+        "exception_count": 1,
+        "exceptions": [
+          {
+            "control_id": "CTL-AP-04",
+            "severity": "MEDIUM",
+            "issue": "Exceeds $5,000.00 CAD Automated Approval Limit",
+            "detail": "Pre-tax subtotal of $6,400.00 CAD exceeds the $5,000.00 automated AP threshold and requires Controller / VP Finance sign-off."
+          }
+        ]
+      }
+    }
+  ]
+}
